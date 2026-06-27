@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tic-Tac-Toe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scene">
+  <div class="board-frame" id="boardFrame">
+    <!-- <h1>Tic <span class="amp">&amp;</span> Tac</h1> -->
+    <h1>Tic-Tac-Toe</h1>
+
+    <div class="mode-row" role="group" aria-label="Game mode">
+      <button class="mode-btn active" id="modeTwoPlayer" type="button">2 Players</button>
+      <button class="mode-btn" id="modeAI" type="button">Vs Computer</button>
+    </div>
+
+    <div class="name-prompt" id="namePrompt">
+      <div class="name-prompt-inner">
+        <label for="nameXInput">Player X name</label>
+        <input type="text" id="nameXInput" maxlength="16" placeholder="Player X" />
+        <label for="nameOInput">Player O name</label>
+        <input type="text" id="nameOInput" maxlength="16" placeholder="Player O" />
+        <button class="mode-btn" id="nameConfirmBtn" type="button">Let's play! 🎈</button>
+      </div>
+    </div>
+
+    <div class="status-line" id="statusLine" aria-live="polite"></div>
+
+    <div class="grid-wrap">
+      <svg class="grid-lines" viewBox="0 0 300 300" preserveAspectRatio="none">
+        <path d="M 101 8 C 100 70, 99 160, 100 292" />
+        <path d="M 200 8 C 201 90, 199 200, 200 292" />
+        <path d="M 8 101 C 80 100, 170 99, 292 100" />
+        <path d="M 8 200 C 90 201, 200 199, 292 200" />
+      </svg>
+      <svg class="win-line" id="winLine" viewBox="0 0 300 300" preserveAspectRatio="none">
+        <path id="winLinePath" d="" />
+      </svg>
+      <div class="confetti-burst" id="confettiBurst"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+
+    <button class="new-round-btn" id="newRoundBtn" type="button">Next round →</button>
+
+    <div class="tray">
+      <div class="score">
+        <div class="score-item score-x">
+          <span class="score-num" id="scoreX">0</span>
+          <span class="score-label" id="scoreLabelX">X 🏆</span>
+        </div>
+        <div class="score-item score-d">
+          <span class="score-num" id="scoreD">0</span>
+          <span class="score-label">🤝 Draws</span>
+        </div>
+        <div class="score-item score-o">
+          <span class="score-num" id="scoreO">0</span>
+          <span class="score-label" id="scoreLabelO">O 🏆</span>
+        </div>
+      </div>
+      <button class="reset-btn" id="resetScoreBtn" type="button">Wipe board</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
