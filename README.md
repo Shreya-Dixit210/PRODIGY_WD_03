@@ -3,9 +3,11 @@ Tic-Tac-Toe 🎉
 A fun, kid-friendly Tic-Tac-Toe web game with a bold cartoon look, bouncy animations, sound effects, and an unbeatable computer opponent.
 
 🔗 Live Demo
+
 https://playtictactoe-game.netlify.app/
 
 📌 Project Overview
+
 Tic-Tac-Toe is a browser-based web game where users can play the classic game either against another person or against an unbeatable computer opponent — all wrapped in a fun, kid-friendly cartoon visual style.
 
 ✨ Features
